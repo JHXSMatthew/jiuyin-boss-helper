@@ -1,0 +1,16 @@
+127.0.0.1 - - [01/Feb/2026 23:57:12] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [01/Feb/2026 23:57:12] "GET /css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/Feb/2026 23:57:12] "GET /js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Feb/2026 23:57:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Feb/2026 23:57:24] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [01/Feb/2026 23:57:25] "GET / HTTP/1.1" 304 -
+usr/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/usr/lib/python3.12/http/server.py", line 1308, in server_bind
+    return super().server_bind()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib/python3.12/socketserver.py", line 473, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use

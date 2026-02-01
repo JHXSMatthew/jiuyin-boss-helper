@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九阴真经 Boss 探点记录器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>九阴真经 Boss 探点记录器</h1>
+        </header>
+        
+        <main>
+            <!-- 快速录入表单 -->
+            <section class="quick-entry">
+                <h2>快速录入 Boss 信息</h2>
+                <form id="bossForm">
+                    <div class="form-group">
+                        <label for="scene">场景:</label>
+                        <select id="scene" required>
+                            <option value="">请选择场景</option>
+                            <option value="燕子坞">燕子坞</option>
+                            <option value="光明顶">光明顶</option>
+                            <option value="武当山">武当山</option>
+                            <option value="峨眉山">峨眉山</option>
+                            <option value="少林寺">少林寺</option>
+                            <option value="华山">华山</option>
+                            <option value="逍遥派">逍遥派</option>
+                            <option value="星宿海">星宿海</option>
+                            <option value="慕容氏">慕容氏</option>
+                            <option value="明教">明教</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">地点描述:</label>
+                        <select id="location" required>
+                            <option value="">请选择地点</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="coordinates">坐标:</label>
+                        <input type="text" id="coordinates" placeholder="如：X:123 Y:456" required readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="type">Boss 类型:</label>
+                        <select id="type" required>
+                            <option value="">请选择类型</option>
+                            <option value="精英">精英</option>
+                            <option value="普通">普通</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="status">状态:</label>
+                        <select id="status">
+                            <option value="活着">活着</option>
+                            <option value="已死">已死</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit">记录 Boss</button>
+                </form>
+            </section>
+            
+            <!-- Boss 列表 -->
+            <section class="boss-list">
+                <h2>今日 Boss 记录</h2>
+                <div id="bossList"></div>
+            </section>
+            
+            <!-- 历史记录 -->
+            <section class="history">
+                <h2>历史记录</h2>
+                <div id="historyList"></div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
